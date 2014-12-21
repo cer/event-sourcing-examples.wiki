@@ -1,8 +1,10 @@
 # Home
 
 This example application is the money transfer application described in my talk [Building and deploying microservices with event sourcing, CQRS and Docker](http://plainoldobjects.com/presentations/building-and-deploying-microservices-with-event-sourcing-cqrs-and-docker/).
-This application consists of loosely coupled components that communicate using events and are implemented using event sourcing (ES) and command query responsibility separation (CQRS).
-These components can be deployed as separate services or, as they are here, packaged as a monolithic application for simplified development and testing.
+This talk describe a way of architecting highly scalable and available applications that is based on microservices, polyglot persistence, 
+event sourcing (ES) and command query responsibility separation (CQRS).
+Applications consist of loosely coupled components that communicate using events. 
+These components can be deployed either as separate services or, as they are here, packaged as a monolithic application for simplified development and testing. 
 
 # Architecture
 

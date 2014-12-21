@@ -18,7 +18,13 @@ Instead, the domain model is broken up into Aggregates.
 Each Aggregate consists of one or more entities along with some value objects. 
 One entity is the aggregate root from which all objects can be reached. 
 An Aggregate does not reference another Aggregate directly – it only has the primary key. 
-Furthermore, a transaction updates only a single Aggregate. TODO-WHY
+Furthermore, a transaction updates only a single Aggregate.
+
+The approach of updating one aggregate per transaction has some important benefits.
+It works extremely well with aggregate-oriented NoSQL databases that do not support arbitrary transactions.
+It also works well with sharded SQL databases since transactions are limited to single shard.
+This approach is also consistent with the ideas about aggregate design in domain driven design including [this](http://martinfowler.com/bliki/DDD_Aggregate.html) 
+and [this](http://dddcommunity.org/wp-content/uploads/files/pdf_articles/Vernon_2011_1.pdf) (pdf).
 
 Consider, for example, a banking domain model consisting of Accounts and MoneyTransfers, which represent a transfer of money from one account to another. 
 In a traditional style domain model there are bidirectional relationships between Accounts and MoneyTransfer.

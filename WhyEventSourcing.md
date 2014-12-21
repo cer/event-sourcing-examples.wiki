@@ -4,6 +4,7 @@ For slides and videos about building microservices using event sourcing and CQRS
 
 # About event sourcing
 
+As described [earlier](WhyEventDrivenArch), event sourcing simplifies the development of event-driven applications.
 The key idea in event sourcing is that rather than persist the current state of a business entity, a service persists the entity’s state changing events.
 For example, the state-changing events for a bank account include AccountOpened, AccountDebited, and AccountCredited.
 When a service recreates an entity’s current state it simply replays the events.
@@ -45,6 +46,10 @@ The separation of concerns means that you no longer implement a single model tha
 Instead, you have two narrowly focused models, one for updates and another for queries.
 In addition, CQRS let’s you scale the command side separately from the query side.
 This is especially relevant since many applications are very read intensive.
-This pattern also improves performance and scalability because the query side can use (denormalized) views that optimized for specific queries. 
+This pattern also improves performance and scalability because the query side can use (denormalized) views that optimized for specific queries.
+ 
+ # Developing applications that use event sourcing
+ 
+ For more information on how to develop applications that use event sourcing please with the [developer guide](DeveloperGuide). 
 
 
