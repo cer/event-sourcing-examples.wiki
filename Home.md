@@ -35,7 +35,7 @@ The following diagram shows the flow:
 
 [[i/eventbasedworkflow.png]]
 
-The Account and MoneyTransfer aggregates reside in separate modules that only communicate via events
+The Account and MoneyTransfer aggregates reside in separate modules (which can be deployed as microservices) that only communicate via events
 
 The Accounts module consists of the following components
 
@@ -55,7 +55,7 @@ Let's now look of the query side of the application.
 
 The application maintains a CQRS-style denormalized view of accounts in MongoDB.
 
-The module responsible for updating MongoDB consists of the following components:
+The module (which could be deployed as a microservice) responsible for updating MongoDB consists of the following components:
 
 * AccountQueryWorkflow - subscribes to events published by Account and MoneyTransfer and updates MongoDB using the AccountInfoRepository
 * AccountInfoRepository - repository for Account info implemented using Spring Data for Mongo 
