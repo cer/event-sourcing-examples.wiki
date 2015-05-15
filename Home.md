@@ -4,7 +4,7 @@ This example application is the money transfer application described in my talk 
 This talk describe a way of architecting highly scalable and available applications that is based on microservices, polyglot persistence, 
 event sourcing (ES) and command query responsibility separation (CQRS).
 Applications consist of loosely coupled components that communicate using events. 
-These components can be deployed either as separate services or, as they are here, packaged as a monolithic application for simplified development and testing. 
+These components can be packaged as a monolithic application for simplified development and testing and then deployed as individual services in production. 
 
 # Architecture
 
