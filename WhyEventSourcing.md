@@ -52,8 +52,6 @@ This pattern also improves performance and scalability because the query side ca
  
 For more information on how to develop applications that use event sourcing please with the [developer guide](DeveloperGuide). 
 
-# About the event store server
 
-The example code can either be run standalone using an embedded event store or as separate services using the event store server. If you would like access to the alpha version of the server then please [fill in this form](http://bit.ly/trialeventuate).
 
 
